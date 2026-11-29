@@ -67,21 +67,25 @@
     </div>
   </header>
 
-  <!-- Mobile Sidebar -->
+  <!-- Mobile Sidebar (Cleaned Up) -->
   <div id="sidebar" class="fixed inset-y-0 right-0 w-64 bg-primary text-white transform translate-x-full transition-transform duration-300 z-50 p-6 md:hidden" aria-hidden="true" inert>
     <button id="close-sidebar" class="absolute top-4 right-4 text-2xl" aria-label="Close menu">
       <i class="fas fa-times" aria-hidden="true"></i>
     </button>
-    <nav class="mt-12 space-y-4" aria-label="Mobile navigation">
-      <a href="#features" class="block text-lg">More</a>
-      <a href="#savings" class="block text-lg">Savings</a>
-      <a href="#help" class="block text-lg">Help</a>
-      <a href="#celebrate" class="block text-lg">Celebrate</a>
-      <a href="#confessions" class="block text-lg">Confessions</a>
-      <a href="#stories" class="block text-lg">Stories</a>
-      <a href="#jobs" class="block text-lg">Jobs</a>
-      <a href="#join" class="block text-lg">Join</a>
-      <a href="https://unholyconfessions.online" target="_blank" rel="noopener noreferrer" class="block text-lg text-gold font-medium mt-4">Open Confession Wall</a>
+    <nav class="mt-12 space-y-6 text-lg" aria-label="Mobile navigation">
+      <a href="#savings" class="block hover:text-gold transition">Savings</a>
+      <a href="#help" class="block hover:text-gold transition">Help</a>
+      <a href="#celebrate" class="block hover:text-gold transition">Celebrate</a>
+      <a href="#confessions" class="block hover:text-gold transition">Confessions</a>
+      <a href="#stories" class="block hover:text-gold transition">Stories</a>
+      <a href="#jobs" class="block hover:text-gold transition">Jobs</a>
+      
+      <!-- Fun Link at Bottom -->
+      <div class="pt-6 border-t border-white/10 mt-6">
+        <a href="https://unholyconfessions.online" target="_blank" rel="noopener noreferrer" class="block text-gold font-medium flex items-center gap-2">
+          <i class="fa-solid fa-ghost"></i> Open Confession Wall
+        </a>
+      </div>
     </nav>
   </div>
   <div id="overlay" class="fixed inset-0 bg-black/50 hidden z-40 md:hidden"></div>
@@ -89,14 +93,12 @@
   <main>
     <!-- 1. Hero / Welcome -->
     <section class="relative text-white py-20 md:py-28" style="background-image: url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=70'); background-size: cover; background-position: center;">
-      <div class="absolute inset-0 bg-primary/80"></div>
+      <div class="absolute inset-0 bg-primary/85"></div>
       <div class="relative max-w-3xl mx-auto px-4">
         <h1 class="font-playfair text-4xl md:text-5xl font-bold mb-6 text-center">Welcome to The Saints of Mark.</h1>
         <div class="text-base md:text-lg text-gray-100 space-y-4 leading-relaxed">
-          <p>Life got busy after leaving St. Mark's, and the group chats just started getting more boring by the day.</p>
-          <p>So four of your own, Rasul, Elvis, Raston, and Hamidu, came up with an idea. Why not build a proper spot where we can actually come together, share wins, help our fellas out, and pass around real opportunities?</p>
-          <p>We threw this together for the Class of '22 and anyone else from our circle who feels like they belong. It is a simple space to stay connected, reconnect with the ones who fell out of sight, and plan the next link-up.</p>
-          <p>Beyond just catching up, we've got saving groups with real interest, ways to back each other up when life throws issues our way, and a spot to have fun and drop anonymous confessions about whatever is happening or happened in our lives.</p>
+          <p>Life got busy after leaving St. Mark's, and the group chats just started getting more boring by the day. So four of your own—Rasul, Elvis, Raston, and Hamidu—came up with an idea: why not build a proper spot where we can actually come together, share wins, help our fellas out, and pass around real opportunities?</p>
+          <p>We threw this together for the Class of '22—and anyone else from our circle who feels like they belong—to have a simple space to stay connected, reconnect with the ones who fell out of sight, and plan the next link-up. Beyond just catching up, we've got saving groups (with real interest), ways to back each other up when life throws issues our way, and a spot to have fun and drop anonymous confessions about whatever is happening—or happened—in our lives.</p>
         </div>
         <div class="text-center mt-8">
           <a href="#join" class="inline-block bg-gold text-primary font-semibold px-8 py-3 rounded-full hover:bg-yellow-300 transition">
@@ -106,7 +108,7 @@
       </div>
     </section>
 
-    <!-- Feature Cards (moved up) -->
+    <!-- Feature Cards -->
     <section id="features" class="py-16 max-w-6xl mx-auto px-4">
       <div class="grid md:grid-cols-3 gap-6">
         <div class="bg-white p-6 rounded-xl shadow-sm text-center">
@@ -131,10 +133,10 @@
     <section id="savings" class="py-16 bg-white">
       <div class="max-w-4xl mx-auto px-4">
         <h2 class="font-playfair text-3xl text-center mb-4">2027 Savings Challenge – NSSF Smartlife Flexi</h2>
-        <p class="text-gray-600 mb-8">This is completely optional. We know people have trust issues with money stuff, so no pressure at all. We're using the NSSF Flexi plan because it actually makes sense, and we explain everything clearly in the savings group.</p>
+        <p class="text-gray-600 mb-8 text-center">This is completely optional. We know people have trust issues with money stuff, so no pressure at all. We're using the NSSF Flexi plan because it actually makes sense, and we explain everything clearly in the savings group.</p>
 
-        <div class="bg-gold/10 border border-gold/30 rounded-xl p-6 mb-8">
-          <p class="font-medium">Here is why this is a no-brainer: The interest is around 13%. If you lock in just 1,000,000 UGX, you walk away with 130,000 UGX in pure interest. Compare that to treasury bonds or MTN/Airtel shares. This is a solid, secure return.</p>
+        <div class="bg-gold/10 border border-gold/30 rounded-xl p-6 mb-8 text-center">
+          <p class="font-medium text-lg">Here is why this is a no-brainer: The interest is around 13%. If you lock in just 1,000,000 UGX, you walk away with 130,000 UGX in pure interest. Compare that to treasury bonds or MTN/Airtel shares. This is a solid, secure return.</p>
           <p class="text-sm text-gray-600 mt-3">Note: the 13% rate is approximate and can change. Confirm the current rate in the savings group.</p>
         </div>
 
@@ -148,7 +150,7 @@
         </div>
 
         <div class="text-center">
-          <a href="https://chat.whatsapp.com/LAZfYTQ23h58GqLSF1uEhO?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer" class="inline-block bg-primary text-white px-8 py-3 rounded-full font-medium">
+          <a href="https://chat.whatsapp.com/LAZfYTQ23h58GqLSF1uEhO?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer" class="inline-block bg-primary text-white px-8 py-3 rounded-full font-medium hover:bg-primary/90 transition">
             Join Savings Group on WhatsApp
           </a>
         </div>
@@ -159,7 +161,7 @@
     <section id="help" class="py-16 bg-cream">
       <div class="max-w-2xl mx-auto px-4">
         <h2 class="font-playfair text-3xl text-center mb-3">Need Help?</h2>
-        <p class="text-gray-600 mb-8">You need help, don't hesitate to reach out so we can fundraise for you. Fill this in and it goes straight to us.</p>
+        <p class="text-gray-600 mb-8 text-center">You need help, don't hesitate to reach out so we can fundraise for you. Fill this in and it goes straight to us.</p>
 
         <form id="help-form" class="bg-white p-6 rounded-xl shadow-sm space-y-4">
           <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -185,7 +187,7 @@
             <label for="help-amount" class="block text-sm font-medium mb-1">How much do you need? <span class="text-gray-400 font-normal">(optional)</span></label>
             <input type="text" id="help-amount" name="Amount Needed" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm" placeholder="e.g. 500,000 UGX">
           </div>
-          <button type="submit" class="w-full bg-primary text-white font-medium py-3 rounded-full hover:bg-primary/90">
+          <button type="submit" class="w-full bg-primary text-white font-medium py-3 rounded-full hover:bg-primary/90 transition">
             Send Request
           </button>
           <p id="help-message" class="text-sm text-center hidden" role="status"></p>
@@ -197,7 +199,7 @@
     <section id="celebrate" class="py-16 bg-white">
       <div class="max-w-2xl mx-auto px-4">
         <h2 class="font-playfair text-3xl text-center mb-3">Celebrate With Us</h2>
-        <p class="text-gray-600 mb-8">Got a win, birthday, marriage, baby shower, or anything worth sharing? Let us know so the circle can celebrate with you.</p>
+        <p class="text-gray-600 mb-8 text-center">Got a win, birthday, marriage, baby shower, or anything worth sharing? Let us know so the circle can celebrate with you.</p>
 
         <form id="celebrate-form" class="bg-cream p-6 rounded-xl shadow-sm space-y-4">
           <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -225,7 +227,7 @@
             <label for="celebrate-extra" class="block text-sm font-medium mb-1">Anything else? <span class="text-gray-400 font-normal">(optional)</span></label>
             <input type="text" id="celebrate-extra" name="Extra" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm" placeholder="Date, location, or just a note">
           </div>
-          <button type="submit" class="w-full bg-primary text-white font-medium py-3 rounded-full hover:bg-primary/90">
+          <button type="submit" class="w-full bg-primary text-white font-medium py-3 rounded-full hover:bg-primary/90 transition">
             Share the Good News
           </button>
           <p id="celebrate-message" class="text-sm text-center hidden" role="status"></p>
@@ -236,11 +238,11 @@
     <!-- 3. Confession Wall -->
     <section id="confessions" class="py-16">
       <div class="max-w-3xl mx-auto px-4">
-        <div class="bg-gray-900 text-white p-8 rounded-2xl">
-          <h2 class="font-playfair text-2xl md:text-3xl mb-3 text-center">What would you say if no one would ever find out it was you?</h2>
-          <p class="text-gray-300 mb-6">Drop it anonymously. No names. No way to trace it back to you. Just say what you need to say about school days or whatever is on your mind. Your privacy stays protected.</p>
+        <div class="bg-gray-900 text-white p-8 md:p-12 rounded-3xl shadow-xl">
+          <h2 class="font-playfair text-2xl md:text-4xl mb-4 text-center">What would you say if no one would ever find out it was you?</h2>
+          <p class="text-gray-300 mb-8 text-center max-w-xl mx-auto">Drop it anonymously. No names. No way to trace it back to you. Just say what you need to say about school days or whatever is on your mind. Your privacy stays protected.</p>
           <div class="text-center">
-            <a href="https://unholyconfessions.online" target="_blank" rel="noopener noreferrer" class="inline-block bg-gold text-primary font-semibold px-8 py-3 rounded-full">
+            <a href="https://unholyconfessions.online" target="_blank" rel="noopener noreferrer" class="inline-block bg-gold text-primary font-semibold px-8 py-3 rounded-full hover:brightness-105 transition">
               Enter the Confession Wall
             </a>
           </div>
@@ -256,17 +258,17 @@
           <div class="bg-cream p-6 rounded-xl">
             <h3 class="font-playfair text-xl mb-2">How AI Can Actually Help Right Now</h3>
             <p class="text-sm text-gray-600 mb-4">A lot of people think AI is just hype or only for tech guys. I have been using it for everyday stuff like writing, learning new things, and even small side work. It has been useful more than I expected. Here is how I am actually using it these days.</p>
-            <a href="https://wa.me/256782323095?text=Hi%2C%20I%20want%20to%20read%20the%20rest%20about%20how%20AI%20can%20help" target="_blank" rel="noopener noreferrer" class="text-sm text-primary underline">Read more</a>
+            <a href="https://wa.me/256782323095?text=Hi%2C%20I%20want%20to%20read%20the%20rest%20about%20how%20AI%20can%20help" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-primary underline decoration-gold decoration-2 underline-offset-4 hover:text-primary/80">Read the rest on WhatsApp &rarr;</a>
           </div>
           <div class="bg-cream p-6 rounded-xl">
             <h3 class="font-playfair text-xl mb-2">The Risk I Took That Changed Everything</h3>
-            <p class="text-sm text-gray-600 mb-4">People around me said it was a bad idea. No backup plan, just decided to go for it. Looking back it worked out, but it was rough at the start.</p>
-            <a href="https://wa.me/256782323095?text=Hi%2C%20I%20want%20to%20read%20the%20rest%20of%20the%20story%20about%20the%20risk%20I%20took" target="_blank" rel="noopener noreferrer" class="text-sm text-primary underline">Read more</a>
+            <p class="text-sm text-gray-600 mb-4">People around me said it was a bad idea. No backup plan, just decided to go for it. Looking back it worked out, but it was rough at the start. Here is what I learned...</p>
+            <a href="https://wa.me/256782323095?text=Hi%2C%20I%20want%20to%20read%20the%20rest%20of%20the%20story%20about%20the%20risk%20I%20took" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-primary underline decoration-gold decoration-2 underline-offset-4 hover:text-primary/80">Read the rest on WhatsApp &rarr;</a>
           </div>
           <div class="bg-cream p-6 rounded-xl">
             <h3 class="font-playfair text-xl mb-2">Why We Need to Talk About Money More</h3>
-            <p class="text-sm text-gray-600 mb-4">Nobody really sat us down to talk about saving or what to do with money. We just saw our parents hustle. Still figuring it out, but this is what’s been helping me.</p>
-            <a href="https://wa.me/256782323095?text=Hi%2C%20I%20want%20to%20read%20the%20rest%20of%20the%20story%20about%20talking%20about%20money" target="_blank" rel="noopener noreferrer" class="text-sm text-primary underline">Read more</a>
+            <p class="text-sm text-gray-600 mb-4">Nobody really sat us down to talk about saving or what to do with money. We just saw our parents hustle. Still figuring it out, but this is what’s been helping me recently...</p>
+            <a href="https://wa.me/256782323095?text=Hi%2C%20I%20want%20to%20read%20the%20rest%20of%20the%20story%20about%20talking%20about%20money" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-primary underline decoration-gold decoration-2 underline-offset-4 hover:text-primary/80">Read the rest on WhatsApp &rarr;</a>
           </div>
         </div>
       </div>
@@ -276,38 +278,42 @@
     <section id="jobs" class="py-16 max-w-6xl mx-auto px-4">
       <h2 class="font-playfair text-3xl text-center mb-10">Jobs & Hiring</h2>
       <div class="grid md:grid-cols-2 gap-6">
-        <div class="bg-white p-6 rounded-xl shadow-sm">
+        <div class="bg-white p-8 rounded-xl shadow-sm">
           <h3 class="font-playfair text-xl mb-3">Looking for a Job?</h3>
-          <p class="text-sm text-gray-600 mb-4">Send your CV directly to the admin.</p>
-          <a href="https://wa.me/256782323095?text=Hi%2C%20I%27m%20from%20St.%20Mark%27s%20Naminya%20and%20I%27m%20looking%20for%20a%20job.%20Here%20is%20my%20CV%3A" target="_blank" rel="noopener noreferrer" class="inline-block bg-gold text-primary px-6 py-2 rounded-full text-sm font-medium">
-            Submit CV via WhatsApp
+          <p class="text-sm text-gray-600 mb-6">Send your CV directly to the admin.</p>
+          <a href="https://wa.me/256782323095?text=Hi%2C%20I%27m%20from%20St.%20Mark%27s%20Naminya%20and%20I%27m%20looking%20for%20a%20job.%20Here%20is%20my%20CV%3A" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-primary text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-primary/90 transition">
+            <i class="fa-brands fa-whatsapp text-lg"></i> Submit CV via WhatsApp
           </a>
         </div>
-        <div class="bg-white p-6 rounded-xl shadow-sm">
+        <div class="bg-white p-8 rounded-xl shadow-sm">
           <h3 class="font-playfair text-xl mb-3">Hiring Talent?</h3>
-          <p class="text-sm text-gray-600 mb-4">Post a role for free.</p>
-          <a href="https://wa.me/256782323095?text=Hi%2C%20I%27d%20like%20to%20post%20a%20job%20for%20the%20St.%20Mark%27s%20community.%20Here%20are%20the%20details%3A" target="_blank" rel="noopener noreferrer" class="inline-block bg-gold text-primary px-6 py-2 rounded-full text-sm font-medium">
-            Post a Job via WhatsApp
+          <p class="text-sm text-gray-600 mb-6">Post a role for free and find vetted talent fast.</p>
+          <a           <p class="text-sm text-gray-600 mb-6">Post a role for free and find vetted talent fast.</p>
+          <a href="https://wa.me/256782323095?text=Hi%2C%20I%27d%20like%20to%20post%20a%20job%20for%20the%20St.%20Mark%27s%20community.%20Here%20are%20the%20details%3A" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-gold text-primary px-6 py-3 rounded-full text-sm font-medium hover:brightness-105 transition">
+            <i class="fa-brands fa-whatsapp text-lg"></i> Post a Job via WhatsApp
           </a>
         </div>
       </div>
     </section>
 
     <!-- Join Main Group / Message Admin -->
-    <section id="join" class="py-12 bg-primary text-white">
-      <div class="max-w-3xl mx-auto px-4">
-        <h2 class="font-playfair text-2xl md:text-3xl mb-4 text-center">Want in on the main group?</h2>
-        <p class="mb-6 text-gray-200">Text me and I’ll add you. That’s where we share events, hangouts, and general updates.</p>
-        <div class="text-center">
-          <a href="https://wa.me/256782323095?text=Hi%2C%20please%20add%20me%20to%20the%20St.%20Mark%27s%20Naminya%20group" target="_blank" rel="noopener noreferrer" class="inline-block bg-gold text-primary font-semibold px-8 py-3 rounded-full">
-            Message Admin to Join
+    <section id="join" class="py-16 bg-primary text-white">
+      <div class="max-w-3xl mx-auto px-4 text-center">
+        <h2 class="font-playfair text-3xl md:text-4xl mb-4">Ready to reconnect and secure your future?</h2>
+        <p class="mb-8 text-gray-200">Text me and I’ll add you to the main group. That’s where we share events, hangouts, and general updates.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="https://wa.me/256782323095?text=Hi%2C%20please%20add%20me%20to%20the%20St.%20Mark%27s%20Naminya%20group" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-gold text-primary font-semibold px-8 py-4 rounded-full hover:brightness-105 transition">
+            <i class="fa-brands fa-whatsapp text-xl"></i> Message Admin to Join
+          </a>
+          <a href="https://chat.whatsapp.com/LAZfYTQ23h58GqLSF1uEhO?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-white text-primary font-semibold px-8 py-4 rounded-full hover:bg-cream transition">
+            <i class="fas fa-piggy-bank"></i> Join Savings Group
           </a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="bg-primary text-gold/80 text-center py-6 text-sm">
+  <footer class="bg-primary text-gold/80 text-center py-8 text-sm border-t border-gold/20">
     Built on trust. Driven by community. Rooted at St. Mark's Naminya SS.
   </footer>
 
@@ -366,14 +372,14 @@
           });
           if (res.ok) {
             messageEl.textContent = 'Sent. We’ll get back to you.';
-            messageEl.className = 'text-sm text-center text-green-700';
+            messageEl.className = 'text-sm text-center text-green-700 font-medium';
             form.reset();
           } else {
             throw new Error('Failed');
           }
         } catch (err) {
           messageEl.textContent = 'Something went wrong. Please try again or message us on WhatsApp.';
-          messageEl.className = 'text-sm text-center text-red-700';
+          messageEl.className = 'text-sm text-center text-red-700 font-medium';
         }
         messageEl.classList.remove('hidden');
       });
