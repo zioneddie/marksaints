@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Share a Celebration | The Saints of Mark</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%230F3B26'/><text x='50' y='62' font-size='40' text-anchor='middle' fill='%23D4B872' font-family='sans-serif' font-weight='bold'>SM</text></svg>">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = { theme: { extend: { colors: { primary: '#0F3B26', gold: '#D4B872', cream: '#F8F7F3' }, fontFamily: { playfair: ['Playfair Display', 'serif'], inter: ['Inter', 'sans-serif'] } } } }
+  </script>
+</head>
+<body class="bg-cream font-inter text-gray-800">
+
+  <header class="sticky top-0 z-50 bg-primary text-white shadow-md">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-gold text-primary flex items-center justify-center font-bold text-lg" aria-hidden="true">SM</div>
+        <div class="font-playfair text-lg">The Saints of Mark</div>
+      </a>
+      <nav class="hidden md:flex gap-6 text-sm" aria-label="Main navigation">
+        <a href="index.html#savings" class="hover:text-gold">Savings</a>
+        <a href="support.html" class="hover:text-gold">Help</a>
+        <a href="celebrate.html" class="hover:text-gold font-medium">Celebrate</a>
+        <a href="ads.html" class="hover:text-gold">Businesses & Jobs</a>
+        <a href="index.html#confessions" class="hover:text-gold">Confessions</a>
+        <a href="index.html#stories" class="hover:text-gold">Stories</a>
+        <a href="index.html#join" class="hover:text-gold">Join</a>
+      </nav>
+      <button id="menu-btn" class="md:hidden text-2xl" aria-label="Open menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+    </div>
+  </header>
+
+  <div id="sidebar" class="fixed inset-y-0 right-0 w-64 bg-primary text-white transform translate-x-full transition-transform duration-300 z-50 p-6 md:hidden" aria-hidden="true" inert>
+    <button id="close-sidebar" class="absolute top-4 right-4 text-2xl" aria-label="Close menu"><i class="fas fa-times"></i></button>
+    <nav class="mt-12 space-y-6 text-lg" aria-label="Mobile navigation">
+      <a href="index.html#savings" class="block">Savings</a>
+      <a href="support.html" class="block">Help</a>
+      <a href="celebrate.html" class="block">Celebrate</a>
+      <a href="ads.html" class="block">Businesses & Jobs</a>
+      <a href="index.html#confessions" class="block">Confessions</a>
+      <a href="index.html#stories" class="block">Stories</a>
+      <a href="index.html#join" class="block">Join</a>
+      <div class="pt-6 border-t border-white/10 mt-6">
+        <a href="https://unholyconfessions.online" target="_blank" rel="noopener noreferrer" class="block text-gold font-medium flex items-center gap-2"><i class="fa-solid fa-ghost"></i> Open Confession Wall</a>
+      </div>
+    </nav>
+  </div>
+  <div id="overlay" class="fixed inset-0 bg-black/50 hidden z-40 md:hidden"></div>
+
+  <main class="py-12">
+    <div class="max-w-2xl mx-auto px-4">
+      <a href="index.html" class="inline-flex items-center gap-2 text-primary text-sm mb-6 hover:underline">&larr; Back to Home</a>
+      <h1 class="font-playfair text-3xl md:text-4xl mb-2">Celebrate With Us</h1>
+      <p class="text-gray-600 mb-8">Got a win, birthday, marriage, baby shower, or anything worth sharing? Let us know so the circle can celebrate with you.</p>
+
+      <form id="celebrate-form" class="bg-white p-6 rounded-xl shadow-sm space-y-4">
+        <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div>
+          <label for="celebrate-occasion" class="block text-sm font-medium mb-1">What are we celebrating?</label>
+          <select id="celebrate-occasion" name="Occasion" required class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm">
+            <option value="">Select one</option>
+            <option value="Birthday">Birthday</option>
+            <option value="Marriage / Wedding">Marriage / Wedding</option>
+            <option value="Baby shower">Baby shower</option>
+            <option value="New job / Promotion">New job / Promotion</option>
+            <option value="Graduation">Graduation</option>
+            <option value="Other win">Other win</option>
+          </select>
+        </div>
+        <div>
+          <label for="celebrate-details" class="block text-sm font-medium mb-1">Tell us a bit more</label>
+          <textarea id="celebrate-details" name="Details" rows="4" required class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm" placeholder="Who, when, and any details we should know..."></textarea>
+        </div>
+        <div>
+          <label for="celebrate-phone" class="block text-sm font-medium mb-1">Your mobile number</label>
+          <input type="tel" id="celebrate-phone" name="Mobile Number" required class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm" placeholder="07xx xxx xxx">
+        </div>
+        <div>
+          <label for="celebrate-extra" class="block text-sm font-medium mb-1">Anything else? <span class="text-gray-400 font-normal">(optional)</span></label>
+          <input type="text" id="celebrate-extra" name="Extra" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm" placeholder="Date, location, or just a note">
+        </div>
+        <button type="submit" class="w-full bg-primary text-white font-medium py-3 rounded-full hover:bg-primary/90">Share the Good News</button>
+        <p id="celebrate-message" class="text-sm text-center hidden" role="status"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="bg-primary text-gold/80 text-center py-8 text-sm border-t border-gold/20">
+    Built on trust. Driven by community. Rooted at St. Mark's Naminya SS.
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const sidebar = document.getElementById('sidebar');
+    const overlay = document.getElementById('overlay');
+    const closeBtn = document.getElementById('close-sidebar');
+    function openSidebar() { sidebar.classList.remove('translate-x-full'); sidebar.setAttribute('aria-hidden','false'); sidebar.removeAttribute('inert'); overlay.classList.remove('hidden'); menuBtn.setAttribute('aria-expanded','true'); }
+    function closeSidebar() { sidebar.classList.add('translate-x-full'); sidebar.setAttribute('aria-hidden','true'); sidebar.setAttribute('inert',''); overlay.classList.add('hidden'); menuBtn.setAttribute('aria-expanded','false'); }
+    menuBtn.addEventListener('click', openSidebar);
+    closeBtn.addEventListener('click', closeSidebar);
+    overlay.addEventListener('click', closeSidebar);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') closeSidebar(); });
+    sidebar.querySelectorAll('a').forEach(l => l.addEventListener('click', closeSidebar));
+
+    const FORMSPREE_URL = 'https://formspree.io/f/xnpjjpky';
+    document.getElementById('celebrate-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const form = e.target;
+      const msg = document.getElementById('celebrate-message');
+      msg.classList.add('hidden');
+      try {
+        const res = await fetch(FORMSPREE_URL, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } });
+        if (res.ok) { msg.textContent = 'Sent. We’ll get back to you.'; msg.className = 'text-sm text-center text-green-700 font-medium'; form.reset(); }
+        else throw new Error();
+      } catch { msg.textContent = 'Something went wrong. Please try again or message us on WhatsApp.'; msg.className = 'text-sm text-center text-red-700 font-medium'; }
+      msg.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
